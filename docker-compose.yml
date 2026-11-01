@@ -1,0 +1,8 @@
+services:
+  gluefiles:
+    image: antlafarge/gluefiles:latest
+    container_name: gluefiles
+    restart: no
+    user: 1027:100
+    volumes:
+      - "/path/to/files:/files"
